@@ -67,3 +67,13 @@ class TestSQLEnergia(unittest.TestCase):
             ('2025-03-02', 12, 1718),
             ('2025-03-03', 12, 1716),
         ])
+
+    def test_ranking_por_regiao(self):
+        self.assertEqual(consulta(self.con, "06_ranking_por_regiao.sql"), [
+            ('N', 'Biomassa Norte', 381, 1),
+            ('NE', 'Sol do Sertao', 306, 1),
+            ('S', 'Ventos do Sul', 626, 1),
+            ('S', 'Pampa Solar', 234, 2),
+            ('SE', 'Rio Grande', 6840, 1),
+            ('SE', 'Angra Beta', 5445, 2),
+        ])
