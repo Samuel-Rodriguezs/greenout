@@ -34,3 +34,7 @@ class TestSQLEsportes(unittest.TestCase):
              ('Wesley', 'Estrela', 2), ('Zeca', 'Furacao', 2), ('Bruno', 'Furacao', 1), ('Cesar', 'Furacao', 1),
              ('Gil', 'Aurora', 1), ('Iago', 'Boreal', 1), ('Jonas', 'Boreal', 1), ('Marcos', 'Citadino', 1),
              ('Rafa', 'Dragoes', 1), ('Tiago', 'Dragoes', 1)])
+
+    def test_ataque_e_defesa(self):
+        self.assertEqual(consulta(self.con, "03_ataque_e_defesa.sql"), [('Boreal', 8, 9), ('Aurora', 6, 3), ('Furacao', 6, 6), ('Estrela', 6, 7), ('Citadino', 4, 4),
+             ('Dragoes', 4, 5)])
