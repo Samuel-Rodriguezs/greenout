@@ -60,3 +60,10 @@ class TestSQLEnergia(unittest.TestCase):
             ('Pampa Solar', '2025-03-01', 12, 74),
             ('Biomassa Norte', '2025-03-03', 12, 50),
         ])
+
+    def test_pico_do_sistema_por_dia(self):
+        self.assertEqual(consulta(self.con, "05_pico_do_sistema_por_dia.sql"), [
+            ('2025-03-01', 12, 1709),
+            ('2025-03-02', 12, 1718),
+            ('2025-03-03', 12, 1716),
+        ])
