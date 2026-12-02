@@ -16,6 +16,7 @@ test: $(TESTS)
 DEPS_cidr = ip_parse.c
 DEPS_ipv6_parse = ip_parse.c
 DEPS_cabecalho_ipv4 = checksum_inet.c
+DEPS_cabecalho_udp = checksum_inet.c
 
 test_%: test_%.c %.c %.h
 	$(CC) $(CFLAGS) -o $@ test_$*.c $*.c $(DEPS_$*)
