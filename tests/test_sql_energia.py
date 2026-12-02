@@ -226,3 +226,8 @@ class TestSQLEnergia(unittest.TestCase):
             ('nuclear', 1800, 1830, 1815),
             ('solar', 0, 483, 57),
         ])
+
+    def test_consumo_sempre_crescente(self):
+        self.assertEqual(consulta(self.con, "18_consumo_sempre_crescente.sql"), [
+            ('Casa Silva',),
+        ])
