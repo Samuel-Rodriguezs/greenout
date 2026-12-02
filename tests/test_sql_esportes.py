@@ -27,3 +27,10 @@ class TestSQLEsportes(unittest.TestCase):
     def test_classificacao(self):
         self.assertEqual(consulta(self.con, "01_classificacao.sql"), [('Aurora', 10, 3, 1, 1, 3), ('Dragoes', 7, 2, 1, 2, -1), ('Estrela', 7, 2, 1, 2, -1),
              ('Furacao', 6, 1, 3, 1, 0), ('Citadino', 5, 1, 2, 2, 0), ('Boreal', 5, 1, 2, 2, -1)])
+
+    def test_artilharia(self):
+        self.assertEqual(consulta(self.con, "02_artilharia.sql"), [('Hugo', 'Boreal', 6), ('Davi', 'Aurora', 3), ('Leo', 'Citadino', 3), ('Abel', 'Furacao', 2),
+             ('Caio', 'Aurora', 2), ('Paulo', 'Dragoes', 2), ('Ugo', 'Estrela', 2), ('Vitor', 'Estrela', 2),
+             ('Wesley', 'Estrela', 2), ('Zeca', 'Furacao', 2), ('Bruno', 'Furacao', 1), ('Cesar', 'Furacao', 1),
+             ('Gil', 'Aurora', 1), ('Iago', 'Boreal', 1), ('Jonas', 'Boreal', 1), ('Marcos', 'Citadino', 1),
+             ('Rafa', 'Dragoes', 1), ('Tiago', 'Dragoes', 1)])
