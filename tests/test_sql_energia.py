@@ -98,3 +98,31 @@ class TestSQLEnergia(unittest.TestCase):
             ('comercial', 2, 10480, 1310.0),
             ('residencial', 2, 1660, 207.5),
         ])
+
+    def test_consumo_acumulado(self):
+        self.assertEqual(consulta(self.con, "10_consumo_acumulado.sql"), [
+            ('Casa Lima', '2025-01', 180, 180),
+            ('Casa Lima', '2025-02', 210, 390),
+            ('Casa Lima', '2025-03', 310, 700),
+            ('Casa Lima', '2025-04', 150, 850),
+            ('Casa Silva', '2025-01', 90, 90),
+            ('Casa Silva', '2025-02', 120, 210),
+            ('Casa Silva', '2025-03', 260, 470),
+            ('Casa Silva', '2025-04', 340, 810),
+            ('Fabrica Textil', '2025-01', 6400, 6400),
+            ('Fabrica Textil', '2025-02', 6000, 12400),
+            ('Fabrica Textil', '2025-03', 7200, 19600),
+            ('Fabrica Textil', '2025-04', 6900, 26500),
+            ('Mercado Central', '2025-01', 1500, 1500),
+            ('Mercado Central', '2025-02', 1400, 2900),
+            ('Mercado Central', '2025-03', 1700, 4600),
+            ('Mercado Central', '2025-04', 1650, 6250),
+            ('Metalurgica Aco', '2025-01', 8200, 8200),
+            ('Metalurgica Aco', '2025-02', 9100, 17300),
+            ('Metalurgica Aco', '2025-03', 8800, 26100),
+            ('Metalurgica Aco', '2025-04', 9600, 35700),
+            ('Padaria Pao Quente', '2025-01', 950, 950),
+            ('Padaria Pao Quente', '2025-02', 1100, 2050),
+            ('Padaria Pao Quente', '2025-03', 980, 3030),
+            ('Padaria Pao Quente', '2025-04', 1200, 4230),
+        ])
