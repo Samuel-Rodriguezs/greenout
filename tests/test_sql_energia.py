@@ -148,3 +148,11 @@ class TestSQLEnergia(unittest.TestCase):
             ('Padaria Pao Quente', '2025-03', 980, -10.9),
             ('Padaria Pao Quente', '2025-04', 1200, 22.4),
         ])
+
+    def test_faixa_de_consumo(self):
+        self.assertEqual(consulta(self.con, "12_faixa_de_consumo.sql"), [
+            ('2025-01', 2, 2, 2),
+            ('2025-02', 2, 2, 2),
+            ('2025-03', 2, 2, 2),
+            ('2025-04', 2, 2, 2),
+        ])
