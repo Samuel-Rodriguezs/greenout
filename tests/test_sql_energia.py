@@ -249,3 +249,13 @@ class TestSQLEnergia(unittest.TestCase):
             ('solar', 540, 3.9),
             ('biomassa', 381, 2.8),
         ])
+
+    def test_tarifa_media_efetiva(self):
+        self.assertEqual(consulta(self.con, "21_tarifa_media_efetiva.sql"), [
+            ('Casa Silva', 340, 276.0, 0.8118, 1),
+            ('Mercado Central', 1650, 1317.5, 0.7985, 2),
+            ('Padaria Pao Quente', 1200, 890.0, 0.7417, 3),
+            ('Casa Lima', 150, 102.5, 0.6833, 4),
+            ('Metalurgica Aco', 9600, 5490.0, 0.5719, 5),
+            ('Fabrica Textil', 6900, 3735.0, 0.5413, 6),
+        ])
