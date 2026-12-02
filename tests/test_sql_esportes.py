@@ -76,3 +76,6 @@ class TestSQLEsportes(unittest.TestCase):
         self.assertEqual(consulta(self.con, "12_jogadores_sem_gol.sql"), [('Enzo', 'Aurora', 'meia'), ('Kleber', 'Boreal', 'zagueiro'), ('Nando', 'Citadino', 'meia'),
              ('Otavio', 'Citadino', 'zagueiro'), ('Sandro', 'Dragoes', 'meia'),
              ('Yuri', 'Estrela', 'zagueiro')])
+
+    def test_gols_por_faixa_de_minuto(self):
+        self.assertEqual(consulta(self.con, "13_gols_por_faixa_de_minuto.sql"), [('01-15', 4), ('16-30', 4), ('31-45', 6), ('46-60', 3), ('61-75', 6), ('76-90', 11)])
