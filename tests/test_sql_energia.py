@@ -240,3 +240,12 @@ class TestSQLEnergia(unittest.TestCase):
             ('2025-03-04', 0, 0),
             ('2025-03-05', 0, 0),
         ])
+
+    def test_participacao_por_tipo(self):
+        self.assertEqual(consulta(self.con, "20_participacao_por_tipo.sql"), [
+            ('hidreletrica', 6840, 49.5),
+            ('nuclear', 5445, 39.4),
+            ('eolica', 626, 4.5),
+            ('solar', 540, 3.9),
+            ('biomassa', 381, 2.8),
+        ])
