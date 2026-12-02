@@ -45,3 +45,7 @@ class TestSQLEsportes(unittest.TestCase):
 
     def test_jogos_sem_gols(self):
         self.assertEqual(consulta(self.con, "05_jogos_sem_gols.sql"), [(1, 'Citadino', 'Dragoes'), (4, 'Citadino', 'Furacao')])
+
+    def test_pontos_mandante_visitante(self):
+        self.assertEqual(consulta(self.con, "06_pontos_mandante_visitante.sql"), [('Aurora', 10, 0), ('Dragoes', 0, 7), ('Estrela', 3, 4), ('Furacao', 0, 6), ('Boreal', 5, 0),
+             ('Citadino', 5, 0)])
