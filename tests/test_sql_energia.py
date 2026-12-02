@@ -40,3 +40,13 @@ class TestSQLEnergia(unittest.TestCase):
             ('solar', 2, 540, 30.0),
             ('biomassa', 1, 381, 42.3),
         ])
+
+    def test_fator_de_capacidade(self):
+        self.assertEqual(consulta(self.con, "03_fator_de_capacidade.sql"), [
+            ('Angra Beta', 640, 5445, 94.5),
+            ('Rio Grande', 900, 6840, 84.4),
+            ('Biomassa Norte', 60, 381, 70.6),
+            ('Ventos do Sul', 200, 626, 34.8),
+            ('Pampa Solar', 90, 234, 28.9),
+            ('Sol do Sertao', 120, 306, 28.3),
+        ])
