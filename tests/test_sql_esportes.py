@@ -49,3 +49,11 @@ class TestSQLEsportes(unittest.TestCase):
     def test_pontos_mandante_visitante(self):
         self.assertEqual(consulta(self.con, "06_pontos_mandante_visitante.sql"), [('Aurora', 10, 0), ('Dragoes', 0, 7), ('Estrela', 3, 4), ('Furacao', 0, 6), ('Boreal', 5, 0),
              ('Citadino', 5, 0)])
+
+    def test_pontos_acumulados_por_rodada(self):
+        self.assertEqual(consulta(self.con, "07_pontos_acumulados_por_rodada.sql"), [('Aurora', 1, 3), ('Aurora', 2, 6), ('Aurora', 3, 6), ('Aurora', 4, 9), ('Aurora', 5, 10),
+             ('Boreal', 1, 0), ('Boreal', 2, 1), ('Boreal', 3, 2), ('Boreal', 4, 2), ('Boreal', 5, 5),
+             ('Citadino', 1, 1), ('Citadino', 2, 1), ('Citadino', 3, 4), ('Citadino', 4, 5), ('Citadino', 5, 5),
+             ('Dragoes', 1, 1), ('Dragoes', 2, 1), ('Dragoes', 3, 4), ('Dragoes', 4, 7), ('Dragoes', 5, 7),
+             ('Estrela', 1, 3), ('Estrela', 2, 4), ('Estrela', 3, 4), ('Estrela', 4, 4), ('Estrela', 5, 7),
+             ('Furacao', 1, 0), ('Furacao', 2, 3), ('Furacao', 3, 4), ('Furacao', 4, 5), ('Furacao', 5, 6)])
