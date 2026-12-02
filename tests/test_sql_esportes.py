@@ -79,3 +79,6 @@ class TestSQLEsportes(unittest.TestCase):
 
     def test_gols_por_faixa_de_minuto(self):
         self.assertEqual(consulta(self.con, "13_gols_por_faixa_de_minuto.sql"), [('01-15', 4), ('16-30', 4), ('31-45', 6), ('46-60', 3), ('61-75', 6), ('76-90', 11)])
+
+    def test_dobradinhas(self):
+        self.assertEqual(consulta(self.con, "14_dobradinhas.sql"), [('Hugo', 14, 3), ('Hugo', 5, 2), ('Leo', 9, 2)])
