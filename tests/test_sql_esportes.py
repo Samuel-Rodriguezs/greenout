@@ -92,3 +92,10 @@ class TestSQLEsportes(unittest.TestCase):
     def test_media_de_gols_por_rodada(self):
         self.assertEqual(consulta(self.con, "17_media_de_gols_por_rodada.sql"), [(1, 3, 7, 2.33, 2.33), (2, 3, 9, 3.0, 2.67), (3, 3, 5, 1.67, 2.33), (4, 3, 5, 1.67, 1.67),
              (5, 3, 8, 2.67, 2.17)])
+
+    def test_primeiro_gol_do_jogo(self):
+        self.assertEqual(consulta(self.con, "18_primeiro_gol_do_jogo.sql"), [(1, 'Hugo', 'Boreal', 12), (3, 'Ugo', 'Estrela', 23), (4, 'Davi', 'Aurora', 81),
+             (5, 'Hugo', 'Boreal', 23), (6, 'Zeca', 'Furacao', 12), (7, 'Tiago', 'Dragoes', 67),
+             (8, 'Zeca', 'Furacao', 12), (9, 'Leo', 'Citadino', 58), (10, 'Davi', 'Aurora', 12),
+             (11, 'Rafa', 'Dragoes', 23), (13, 'Abel', 'Furacao', 23), (14, 'Marcos', 'Citadino', 34),
+             (15, 'Wesley', 'Estrela', 88)])
