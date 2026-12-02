@@ -64,3 +64,6 @@ class TestSQLEsportes(unittest.TestCase):
 
     def test_sequencia_invicta(self):
         self.assertEqual(consulta(self.con, "09_sequencia_invicta.sql"), [('Furacao', 4), ('Aurora', 2), ('Boreal', 2), ('Citadino', 2), ('Dragoes', 2), ('Estrela', 2)])
+
+    def test_maior_sequencia_de_vitorias(self):
+        self.assertEqual(consulta(self.con, "10_maior_sequencia_de_vitorias.sql"), [('Aurora', 2, 1, 2), ('Dragoes', 2, 3, 4)])
