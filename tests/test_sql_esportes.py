@@ -67,3 +67,7 @@ class TestSQLEsportes(unittest.TestCase):
 
     def test_maior_sequencia_de_vitorias(self):
         self.assertEqual(consulta(self.con, "10_maior_sequencia_de_vitorias.sql"), [('Aurora', 2, 1, 2), ('Dragoes', 2, 3, 4)])
+
+    def test_artilheiro_por_time(self):
+        self.assertEqual(consulta(self.con, "11_artilheiro_por_time.sql"), [('Boreal', 'Hugo', 6), ('Aurora', 'Davi', 3), ('Citadino', 'Leo', 3), ('Dragoes', 'Paulo', 2),
+             ('Estrela', 'Ugo', 2), ('Furacao', 'Abel', 2)])
