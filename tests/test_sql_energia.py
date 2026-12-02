@@ -21,3 +21,13 @@ class TestSQLEnergia(unittest.TestCase):
         self.assertEqual(n, 54)
         n = self.con.execute("SELECT COUNT(*) FROM consumo").fetchone()[0]
         self.assertEqual(n, 24)
+
+    def test_geracao_por_usina(self):
+        self.assertEqual(consulta(self.con, "01_geracao_por_usina.sql"), [
+            ('Rio Grande', 6840),
+            ('Angra Beta', 5445),
+            ('Ventos do Sul', 626),
+            ('Biomassa Norte', 381),
+            ('Sol do Sertao', 306),
+            ('Pampa Solar', 234),
+        ])
