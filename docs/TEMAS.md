@@ -30,7 +30,7 @@ Formato: `- [ ] pasta/prefixo — descrição`
 - [x] python/fp_ — programação funcional: monads (Maybe, Either, Writer, State), lenses, transducers, memoização, composição, currying, streams preguiçosos
 - [x] python/gen_ — geradores de dados fictícios com seed: nomes, endereços, CPF/CNPJ válidos, e-mails, lorem, séries temporais, grafos aleatórios
 - [x] python/puz_ — puzzles: nonograma, quebra-cabeça de 15, kakuro, KenKen, torre de cubos, cavalo de Euler, labirinto de Hanói
-- [ ] python/rel_ — relatórios: geradores de tabelas Markdown/HTML/CSV, gráficos ASCII de barras/linhas, templates, formatação numérica pt-BR, paginação de texto
+- [x] python/rel_ — relatórios: geradores de tabelas Markdown/HTML/CSV, gráficos ASCII de barras/linhas, templates, formatação numérica pt-BR, paginação de texto
 
 ## Go
 
@@ -42,19 +42,19 @@ Formato: `- [ ] pasta/prefixo — descrição`
 
 - [x] js-geo/ — geometria e mapas: haversine, polígonos, hull, quadtree, projeção, geohash, rotas
 - [x] js-img/ — imagem em matrizes: convolução, bordas, histogramas, dithering, paletas, redimensionamento
-- [ ] js-fp/ — programação funcional: lenses, transducers, monads, parser combinators, Either/Maybe
+- [x] js-fp/ — programação funcional: lenses, transducers, monads, parser combinators, Either/Maybe
 
 ## C
 
 - [x] c-os/ — alocadores (buddy, slab), escalonadores, tabela de páginas, pilha de chamadas simulada
-- [ ] c-net/ — parser de IP/CIDR, checksums, codificação TLV, máquina de estados de protocolo
+- [x] c-net/ — parser de IP/CIDR, checksums, codificação TLV, máquina de estados de protocolo
 
 ## Outros
 
-- [ ] lua-games/ — jogos de tabuleiro e cartas em Lua com testes
-- [ ] shell-lib/ — utilitários POSIX sh (sem bash) com testes via Python
-- [ ] sql/energia — energia: usinas, medições, consumo por faixa, picos, tarifa (SQLite)
-- [ ] sql/esportes — esportes: campeonato, jogos, classificação, artilharia, sequências (SQLite)
+- [x] lua-games/ — jogos de tabuleiro e cartas em Lua com testes
+- [x] shell-lib/ — utilitários POSIX sh (sem bash) com testes via Python
+- [x] sql/energia — energia: usinas, medições, consumo por faixa, picos, tarifa (SQLite)
+- [x] sql/esportes — esportes: campeonato, jogos, classificação, artilharia, sequências (SQLite)
 - [ ] sql/clima — clima: estações, medições, médias móveis, anomalias, recordes (SQLite)
 - [ ] sql/seguros — seguros: apólices, sinistros, prêmios, sinistralidade, renovações (SQLite)
 - [ ] sql/rede_social — rede social: usuários, posts, seguidores, grafo de amizade com CTE recursiva (SQLite)
