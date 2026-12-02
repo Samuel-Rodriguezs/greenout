@@ -31,3 +31,12 @@ class TestSQLEnergia(unittest.TestCase):
             ('Sol do Sertao', 306),
             ('Pampa Solar', 234),
         ])
+
+    def test_geracao_por_tipo(self):
+        self.assertEqual(consulta(self.con, "02_geracao_por_tipo.sql"), [
+            ('hidreletrica', 1, 6840, 760.0),
+            ('nuclear', 1, 5445, 605.0),
+            ('eolica', 1, 626, 69.6),
+            ('solar', 2, 540, 30.0),
+            ('biomassa', 1, 381, 42.3),
+        ])
