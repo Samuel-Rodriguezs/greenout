@@ -77,3 +77,9 @@ class TestSQLEnergia(unittest.TestCase):
             ('SE', 'Rio Grande', 6840, 1),
             ('SE', 'Angra Beta', 5445, 2),
         ])
+
+    def test_usinas_sem_manutencao(self):
+        self.assertEqual(consulta(self.con, "07_usinas_sem_manutencao.sql"), [
+            ('Biomassa Norte', 'biomassa'),
+            ('Pampa Solar', 'solar'),
+        ])
