@@ -85,3 +85,6 @@ class TestSQLEsportes(unittest.TestCase):
 
     def test_penaltis_por_time(self):
         self.assertEqual(consulta(self.con, "15_penaltis_por_time.sql"), [('Furacao', 3, 6, 50.0), ('Citadino', 1, 4, 25.0)])
+
+    def test_invictos_em_casa(self):
+        self.assertEqual(consulta(self.con, "16_invictos_em_casa.sql"), [('Citadino',), ('Estrela',), ('Furacao',)])
