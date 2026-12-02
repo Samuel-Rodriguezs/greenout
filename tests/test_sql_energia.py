@@ -217,3 +217,12 @@ class TestSQLEnergia(unittest.TestCase):
             ('Metalurgica Aco', '2025-03', 8800),
             ('Metalurgica Aco', '2025-04', 9600),
         ])
+
+    def test_geracao_por_hora_por_tipo(self):
+        self.assertEqual(consulta(self.con, "17_geracao_por_hora_por_tipo.sql"), [
+            ('biomassa', 121, 135, 125),
+            ('eolica', 176, 235, 215),
+            ('hidreletrica', 2100, 2460, 2280),
+            ('nuclear', 1800, 1830, 1815),
+            ('solar', 0, 483, 57),
+        ])
