@@ -57,3 +57,7 @@ class TestSQLEsportes(unittest.TestCase):
              ('Dragoes', 1, 1), ('Dragoes', 2, 1), ('Dragoes', 3, 4), ('Dragoes', 4, 7), ('Dragoes', 5, 7),
              ('Estrela', 1, 3), ('Estrela', 2, 4), ('Estrela', 3, 4), ('Estrela', 4, 4), ('Estrela', 5, 7),
              ('Furacao', 1, 0), ('Furacao', 2, 3), ('Furacao', 3, 4), ('Furacao', 4, 5), ('Furacao', 5, 6)])
+
+    def test_lider_por_rodada(self):
+        self.assertEqual(consulta(self.con, "08_lider_por_rodada.sql"), [(1, 'Estrela', 3, 2), (2, 'Aurora', 6, 2), (3, 'Aurora', 6, 1), (4, 'Aurora', 9, 3),
+             (5, 'Aurora', 10, 3)])
