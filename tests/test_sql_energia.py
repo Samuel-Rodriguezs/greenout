@@ -91,3 +91,10 @@ class TestSQLEnergia(unittest.TestCase):
             ('Sol do Sertao', 'limpeza de paineis', 3, 101),
             ('Ventos do Sul', 'lubrificacao', 3, 212),
         ])
+
+    def test_consumo_por_classe(self):
+        self.assertEqual(consulta(self.con, "09_consumo_por_classe.sql"), [
+            ('industrial', 2, 62200, 7775.0),
+            ('comercial', 2, 10480, 1310.0),
+            ('residencial', 2, 1660, 207.5),
+        ])
