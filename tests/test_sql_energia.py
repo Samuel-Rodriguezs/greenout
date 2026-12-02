@@ -126,3 +126,25 @@ class TestSQLEnergia(unittest.TestCase):
             ('Padaria Pao Quente', '2025-03', 980, 3030),
             ('Padaria Pao Quente', '2025-04', 1200, 4230),
         ])
+
+    def test_variacao_mensal(self):
+        self.assertEqual(consulta(self.con, "11_variacao_mensal.sql"), [
+            ('Casa Lima', '2025-02', 210, 16.7),
+            ('Casa Lima', '2025-03', 310, 47.6),
+            ('Casa Lima', '2025-04', 150, -51.6),
+            ('Casa Silva', '2025-02', 120, 33.3),
+            ('Casa Silva', '2025-03', 260, 116.7),
+            ('Casa Silva', '2025-04', 340, 30.8),
+            ('Fabrica Textil', '2025-02', 6000, -6.3),
+            ('Fabrica Textil', '2025-03', 7200, 20.0),
+            ('Fabrica Textil', '2025-04', 6900, -4.2),
+            ('Mercado Central', '2025-02', 1400, -6.7),
+            ('Mercado Central', '2025-03', 1700, 21.4),
+            ('Mercado Central', '2025-04', 1650, -2.9),
+            ('Metalurgica Aco', '2025-02', 9100, 11.0),
+            ('Metalurgica Aco', '2025-03', 8800, -3.3),
+            ('Metalurgica Aco', '2025-04', 9600, 9.1),
+            ('Padaria Pao Quente', '2025-02', 1100, 15.8),
+            ('Padaria Pao Quente', '2025-03', 980, -10.9),
+            ('Padaria Pao Quente', '2025-04', 1200, 22.4),
+        ])
