@@ -88,3 +88,7 @@ class TestSQLEsportes(unittest.TestCase):
 
     def test_invictos_em_casa(self):
         self.assertEqual(consulta(self.con, "16_invictos_em_casa.sql"), [('Citadino',), ('Estrela',), ('Furacao',)])
+
+    def test_media_de_gols_por_rodada(self):
+        self.assertEqual(consulta(self.con, "17_media_de_gols_por_rodada.sql"), [(1, 3, 7, 2.33, 2.33), (2, 3, 9, 3.0, 2.67), (3, 3, 5, 1.67, 2.33), (4, 3, 5, 1.67, 1.67),
+             (5, 3, 8, 2.67, 2.17)])
