@@ -156,3 +156,13 @@ class TestSQLEnergia(unittest.TestCase):
             ('2025-03', 2, 2, 2),
             ('2025-04', 2, 2, 2),
         ])
+
+    def test_fatura_por_faixa(self):
+        self.assertEqual(consulta(self.con, "13_fatura_por_faixa.sql"), [
+            ('Metalurgica Aco', 8800, 4970.0),
+            ('Fabrica Textil', 7200, 3930.0),
+            ('Mercado Central', 1700, 1365.0),
+            ('Padaria Pao Quente', 980, 686.0),
+            ('Casa Lima', 310, 241.5),
+            ('Casa Silva', 260, 196.0),
+        ])
