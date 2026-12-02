@@ -42,3 +42,6 @@ class TestSQLEsportes(unittest.TestCase):
     def test_maiores_goleadas(self):
         self.assertEqual(consulta(self.con, "04_maiores_goleadas.sql"), [(1, 'Estrela', 3, 1, 'Furacao'), (2, 'Dragoes', 1, 3, 'Furacao'), (3, 'Citadino', 2, 0, 'Estrela'),
              (4, 'Aurora', 2, 0, 'Estrela')])
+
+    def test_jogos_sem_gols(self):
+        self.assertEqual(consulta(self.con, "05_jogos_sem_gols.sql"), [(1, 'Citadino', 'Dragoes'), (4, 'Citadino', 'Furacao')])
