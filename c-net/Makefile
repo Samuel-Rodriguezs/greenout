@@ -12,8 +12,11 @@ test: $(TESTS)
 	done
 	@echo "Todos os testes de c-net passaram."
 
+# Dependencias extras: DEPS_<nome> = outros.c
+DEPS_cidr = ip_parse.c
+
 test_%: test_%.c %.c %.h
-	$(CC) $(CFLAGS) -o $@ test_$*.c $*.c
+	$(CC) $(CFLAGS) -o $@ test_$*.c $*.c $(DEPS_$*)
 
 clean:
 	rm -f $(TESTS)
