@@ -201,3 +201,19 @@ class TestSQLEnergia(unittest.TestCase):
             ('Padaria Pao Quente', '2025-03', 980, 1040.0),
             ('Padaria Pao Quente', '2025-04', 1200, 1090.0),
         ])
+
+    def test_acima_da_media_da_classe(self):
+        self.assertEqual(consulta(self.con, "16_acima_da_media_da_classe.sql"), [
+            ('Casa Lima', '2025-02', 210),
+            ('Casa Lima', '2025-03', 310),
+            ('Casa Silva', '2025-03', 260),
+            ('Casa Silva', '2025-04', 340),
+            ('Mercado Central', '2025-01', 1500),
+            ('Mercado Central', '2025-02', 1400),
+            ('Mercado Central', '2025-03', 1700),
+            ('Mercado Central', '2025-04', 1650),
+            ('Metalurgica Aco', '2025-01', 8200),
+            ('Metalurgica Aco', '2025-02', 9100),
+            ('Metalurgica Aco', '2025-03', 8800),
+            ('Metalurgica Aco', '2025-04', 9600),
+        ])
