@@ -231,3 +231,12 @@ class TestSQLEnergia(unittest.TestCase):
         self.assertEqual(consulta(self.con, "18_consumo_sempre_crescente.sql"), [
             ('Casa Silva',),
         ])
+
+    def test_calendario_de_geracao(self):
+        self.assertEqual(consulta(self.con, "19_calendario_de_geracao.sql"), [
+            ('2025-03-01', 18, 4612),
+            ('2025-03-02', 18, 4607),
+            ('2025-03-03', 18, 4613),
+            ('2025-03-04', 0, 0),
+            ('2025-03-05', 0, 0),
+        ])
