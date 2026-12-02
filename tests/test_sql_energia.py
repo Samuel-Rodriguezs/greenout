@@ -166,3 +166,10 @@ class TestSQLEnergia(unittest.TestCase):
             ('Casa Lima', 310, 241.5),
             ('Casa Silva', 260, 196.0),
         ])
+
+    def test_maior_consumidor_por_classe(self):
+        self.assertEqual(consulta(self.con, "14_maior_consumidor_por_classe.sql"), [
+            ('comercial', 'Mercado Central', 6250),
+            ('industrial', 'Metalurgica Aco', 35700),
+            ('residencial', 'Casa Lima', 850),
+        ])
