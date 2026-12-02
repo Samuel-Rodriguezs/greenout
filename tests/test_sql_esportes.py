@@ -99,3 +99,7 @@ class TestSQLEsportes(unittest.TestCase):
              (8, 'Zeca', 'Furacao', 12), (9, 'Leo', 'Citadino', 58), (10, 'Davi', 'Aurora', 12),
              (11, 'Rafa', 'Dragoes', 23), (13, 'Abel', 'Furacao', 23), (14, 'Marcos', 'Citadino', 34),
              (15, 'Wesley', 'Estrela', 88)])
+
+    def test_gols_nos_minutos_finais(self):
+        self.assertEqual(consulta(self.con, "19_gols_nos_minutos_finais.sql"), [(1, 'Davi', 'Aurora', 88), (5, 'Vitor', 'Estrela', 90), (6, 'Abel', 'Furacao', 88),
+             (8, 'Iago', 'Boreal', 88), (14, 'Hugo', 'Boreal', 90), (15, 'Wesley', 'Estrela', 88)])
